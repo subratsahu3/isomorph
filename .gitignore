@@ -36,3 +36,6 @@ ENV/
 # Project Output
 *.log
 isomorph_dossier.md
+
+# Security & cache hygiene
+security-artifacts/
